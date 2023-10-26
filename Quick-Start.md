@@ -1,4 +1,3 @@
-# Quick Start
 ### Install All Required Libraries
 Debian or Ubuntu:
 
