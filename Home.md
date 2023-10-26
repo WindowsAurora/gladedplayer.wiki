@@ -1,2 +1,2 @@
 # Welcome to the gladedplayer wiki!
-Index:
+See The SiderBar In The Right For Index.
