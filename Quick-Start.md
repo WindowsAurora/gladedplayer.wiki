@@ -16,4 +16,4 @@ _click the Header text to grab the latest version from GitHub releases_
 
 Then Run This Command In The Directory You Unextracted The Zip File From.
 
-./main.sh <your song file name> <display_effect(optional)> <Your custom command(optional)>
+`./main.sh <your song file name> <display_effect(optional)> <Your custom command(optional)>`
